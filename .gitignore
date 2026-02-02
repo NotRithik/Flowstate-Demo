@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Environment (but NOT .env.example since we want testers to use it)
+backend/.env
+
+# Build artifacts
+contracts/out/
+contracts/cache/
+contracts/broadcast/
+frontend/.next/
+frontend/out/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+.env
+
+# Test artifacts (user's signed intents - start fresh)
+# Uncomment if you want to preserve history:
+# backend/intents.json
